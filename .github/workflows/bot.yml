@@ -15,7 +15,7 @@ on:
     types: [submitted]
   # Rattrapage : GitHub ne déclenche rien sur les revues d'une PR en conflit
   schedule:
-    - cron: '*/15 * * * *'
+    - cron: '*/15 6-12 * * 4,5'  # jeudi et vendredi matin seulement (heure UTC)
   workflow_dispatch:
 
 permissions:
